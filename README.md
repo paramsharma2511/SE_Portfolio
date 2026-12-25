@@ -1,3 +1,6 @@
+## About Me
+
+I am interested in software engineering, application development and problem-solving. I enjoy exploring programming concepts, building practical applications and learning technologies that help develop reliable software solutions. Currently focusing on Java, C++, Data Structures and Algorithms, and Software Engineering.
 
 Welcome to my software engineering portfolio. This repository showcases projects developed using Java, C++ and Python, with a focus on object-oriented programming, application development, problem-solving and backend development.
 
