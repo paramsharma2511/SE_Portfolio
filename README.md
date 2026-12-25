@@ -13,17 +13,12 @@ A console-based inventory management application designed to handle basic produc
 
 Key Features:
 
-Product registration and management with unique product identification.
-
-Stock updates and inventory tracking.
-
-Sales operations with automatic stock adjustments.
-
-Product search and inventory filtering.
-
-Input validation and exception handling to manage invalid operations.
-
-Concepts Demonstrated: Classes and Objects, Encapsulation, Java Collections, Exception Handling and Modular Programming.
+-Product registration and management with unique product identification.
+-Stock updates and inventory tracking.
+-Sales operations with automatic stock adjustments.
+-Product search and inventory filtering.
+-Input validation and exception handling to manage invalid operations.
+-Concepts Demonstrated: Classes and Objects, Encapsulation, Java Collections, Exception Handling and Modular Programming.
 
 Testing: 8 automated test cases passed.
 
@@ -35,17 +30,12 @@ A command-line application developed in C++ to process application log entries a
 
 Key Features:
 
-Parses and processes application log entries.
-
-Classifies events into DEBUG, INFO, WARNING, ERROR and CRITICAL categories.
-
-Generates severity-wise event counts and summaries.
-
-Extracts error information along with source line numbers.
-
-Handles invalid and unsupported log formats.
-
-Concepts Demonstrated: C++ STL, Vectors, Maps, String Processing, Enumerations and Exception Handling.
+-Parses and processes application log entries.
+-Classifies events into DEBUG, INFO, WARNING, ERROR and CRITICAL categories.
+-Generates severity-wise event counts and summaries.
+-Extracts error information along with source line numbers.
+-Handles invalid and unsupported log formats.
+-Concepts Demonstrated: C++ STL, Vectors, Maps, String Processing, Enumerations and Exception Handling.
 
 Testing: 5 automated test cases passed, along with a successful command-line execution test.
 
@@ -57,11 +47,11 @@ A lightweight backend application developed using FastAPI to manage tasks throug
 
 Key Features:
 
-REST API endpoints for complete CRUD operations.
-
-Request validation using Pydantic models.
-
-Task filtering and pagination for organized data retrieval.
+-REST API endpoints for complete CRUD operations.
+-Request validation using Pydantic models.
+-Task filtering and pagination for organized data retrieval.
+-Structured API responses and HTTP error handling.
+-Automated testing of API functionality and invalid requests.
 
 Structured API responses and HTTP error handling.
 
