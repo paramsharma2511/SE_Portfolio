@@ -13,12 +13,12 @@ A console-based inventory management application designed to handle basic produc
 
 Key Features:
 
--Product registration and management with unique product identification.
--Stock updates and inventory tracking.
--Sales operations with automatic stock adjustments.
--Product search and inventory filtering.
--Input validation and exception handling to manage invalid operations.
--Concepts Demonstrated: Classes and Objects, Encapsulation, Java Collections, Exception Handling and Modular Programming.
+--Product registration and management with unique product identification.
+--Stock updates and inventory tracking.
+--Sales operations with automatic stock adjustments.
+--Product search and inventory filtering.
+--Input validation and exception handling to manage invalid operations.
+--Concepts Demonstrated: Classes and Objects, Encapsulation, Java Collections, Exception Handling and Modular Programming.
 
 Testing: 8 automated test cases passed.
 
