@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Java
+*.class
+out/
+
+# C/C++
+*.o
+*.out
+log_engine
+test_log_engine
+
+# IDE
+.vscode/
+.idea/
