@@ -1,4 +1,3 @@
-# Param Sharma — Capgemini Software Engineer Portfolio
 
 Welcome to my software engineering portfolio. This repository showcases projects developed using Java, C++ and Python, with a focus on object-oriented programming, application development, problem-solving and backend development.
 
@@ -6,7 +5,7 @@ The projects demonstrate my understanding of programming fundamentals, applicati
 
 ## Projects
 
-1. Inventory Management System
+### 1. Inventory Management System
 
 Tech Stack: Java, Object-Oriented Programming, Collections Framework
 
@@ -28,7 +27,7 @@ Concepts Demonstrated: Classes and Objects, Encapsulation, Java Collections, Exc
 
 Testing: 8 automated test cases passed.
 
-2. Log Processing Engine
+### 2. Log Processing Engine
 
 Tech Stack: C++17, STL, Object-Oriented Programming
 
@@ -50,7 +49,7 @@ Concepts Demonstrated: C++ STL, Vectors, Maps, String Processing, Enumerations a
 
 Testing: 5 automated test cases passed, along with a successful command-line execution test.
 
-3. TaskFlow – Task Management REST API
+### 3. TaskFlow – Task Management REST API
 
 Tech Stack: Python, FastAPI, Pydantic, Pytest
 
